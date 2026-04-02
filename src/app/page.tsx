@@ -75,11 +75,11 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
       products={[
-        { id: "1", name: "Birria Tacos", price: "$14.99", imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg", imageAlt: "Birria Tacos" },
-        { id: "2", name: "Trompo Tacos", price: "$12.99", imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg", imageAlt: "Trompo Tacos" },
-        { id: "3", name: "Quesabirrias", price: "$15.99", imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg", imageAlt: "Quesabirrias" },
+        { id: "1", name: "Birria Tacos", price: "$14.99", imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg?_wi=1", imageAlt: "Birria Tacos" },
+        { id: "2", name: "Trompo Tacos", price: "$12.99", imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg?_wi=1", imageAlt: "Trompo Tacos" },
+        { id: "3", name: "Quesabirrias", price: "$15.99", imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg?_wi=1", imageAlt: "Quesabirrias" },
         { id: "4", name: "Asada Tacos", price: "$13.99", imageSrc: "http://img.b2bpic.net/free-photo/man-tattoos-makes-barbecue-grill-meat-outdoors_1321-1046.jpg", imageAlt: "Asada Tacos" },
-        { id: "5", name: "Consommé Cup", price: "$5.99", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg", imageAlt: "Consommé" },
+        { id: "5", name: "Consommé Cup", price: "$5.99", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg?_wi=1", imageAlt: "Consommé" },
       ]}
       title="Signature Menu"
       description="Handcrafted Mexican street flavor, elevated."
@@ -97,8 +97,8 @@ export default function LandingPage() {
       features={[
         {
           id: 1,
-          title: "24/7 Availability",          description: "Always here when cravings strike.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg", imageAlt: "luxury food photography taco" },
-          phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg", imageAlt: "luxury food photography taco" },
+          title: "24/7 Availability",          description: "Always here when cravings strike.",          phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg?_wi=1", imageAlt: "luxury food photography taco" },
+          phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg?_wi=2", imageAlt: "luxury food photography taco" },
         },
       ]}
     />
@@ -109,11 +109,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", title: "Amazing", quote: "Best birria tacos in Dallas", name: "Sarah J.", role: "Foodie", imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg", imageAlt: "birria taco macro shot" },
-        { id: "2", title: "Perfect", quote: "Perfect late-night tacos", name: "Marcus R.", role: "Regular", imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg", imageAlt: "trompo tacos gourmet" },
-        { id: "3", title: "Strong", quote: "One of the strongest taco spots on Lemmon Ave", name: "David K.", role: "Critic", imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg", imageAlt: "quesabirria dipping in broth" },
-        { id: "4", title: "Love it", quote: "The quesabirria is legendary.", name: "Elena M.", role: "Local", imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg", imageAlt: "modern taqueria interior" },
-        { id: "5", title: "Unmatched", quote: "The atmosphere and food are top tier.", name: "Julian V.", role: "Food Blogger", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg", imageAlt: "fresh ingredients macro shot" },
+        { id: "1", title: "Amazing", quote: "Best birria tacos in Dallas", name: "Sarah J.", role: "Foodie", imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg?_wi=2", imageAlt: "birria taco macro shot" },
+        { id: "2", title: "Perfect", quote: "Perfect late-night tacos", name: "Marcus R.", role: "Regular", imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg?_wi=2", imageAlt: "trompo tacos gourmet" },
+        { id: "3", title: "Strong", quote: "One of the strongest taco spots on Lemmon Ave", name: "David K.", role: "Critic", imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg?_wi=2", imageAlt: "quesabirria dipping in broth" },
+        { id: "4", title: "Love it", quote: "The quesabirria is legendary.", name: "Elena M.", role: "Local", imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg?_wi=2", imageAlt: "modern taqueria interior" },
+        { id: "5", title: "Unmatched", quote: "The atmosphere and food are top tier.", name: "Julian V.", role: "Food Blogger", imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg?_wi=3", imageAlt: "fresh ingredients macro shot" },
       ]}
       title="What Guests Say"
       description="Authentic feedback from our community."
