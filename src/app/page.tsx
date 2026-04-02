@@ -67,7 +67,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/flat-lay-tacos-frame-with-copy-space_23-2148629358.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/flat-lay-tacos-frame-with-copy-space_23-2148629358.jpg?_wi=1"
       imageAlt="Premium Birria Taco"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -128,21 +128,21 @@ export default function LandingPage() {
           id: "1",
           name: "Birria Tacos",
           price: "$14.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg?_wi=1",
           imageAlt: "Birria Tacos",
         },
         {
           id: "2",
           name: "Trompo Tacos",
           price: "$12.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg?_wi=1",
           imageAlt: "Trompo Tacos",
         },
         {
           id: "3",
           name: "Quesabirrias",
           price: "$15.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg?_wi=1",
           imageAlt: "Quesabirrias",
         },
         {
@@ -156,7 +156,7 @@ export default function LandingPage() {
           id: "5",
           name: "Consommé Cup",
           price: "$5.99",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg?_wi=1",
           imageAlt: "Consommé",
         },
       ]}
@@ -175,12 +175,12 @@ export default function LandingPage() {
           title: "24/7 Availability",
           description: "Always here when cravings strike.",
           phoneOne: {
-            imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg?_wi=1",
           },
           phoneTwo: {
-            imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg",
+            imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg?_wi=2",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-tacos-frame-with-copy-space_23-2148629358.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-tacos-frame-with-copy-space_23-2148629358.jpg?_wi=2",
           imageAlt: "luxury food photography taco",
         },
       ]}
@@ -201,7 +201,7 @@ export default function LandingPage() {
           quote: "Best birria tacos in Dallas",
           name: "Sarah J.",
           role: "Foodie",
-          imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sausages-mustard-beer_140725-10103.jpg?_wi=2",
           imageAlt: "birria taco macro shot",
         },
         {
@@ -210,7 +210,7 @@ export default function LandingPage() {
           quote: "Perfect late-night tacos",
           name: "Marcus R.",
           role: "Regular",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-mexican-food-with-nachos_23-2148614388.jpg?_wi=2",
           imageAlt: "trompo tacos gourmet",
         },
         {
@@ -219,7 +219,7 @@ export default function LandingPage() {
           quote: "One of the strongest taco spots on Lemmon Ave",
           name: "David K.",
           role: "Critic",
-          imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hand-holding-delicious-taco_23-2151048001.jpg?_wi=2",
           imageAlt: "quesabirria dipping in broth",
         },
         {
@@ -228,7 +228,7 @@ export default function LandingPage() {
           quote: "The quesabirria is legendary.",
           name: "Elena M.",
           role: "Local",
-          imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/restaurant-hall-with-round-square-tables-some-chairs-plants_140725-8030.jpg?_wi=2",
           imageAlt: "modern taqueria interior",
         },
         {
@@ -237,7 +237,7 @@ export default function LandingPage() {
           quote: "The atmosphere and food are top tier.",
           name: "Julian V.",
           role: "Food Blogger",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tomatoes-avocados-peppers-tray_23-2148685368.jpg?_wi=3",
           imageAlt: "fresh ingredients macro shot",
         },
       ]}
